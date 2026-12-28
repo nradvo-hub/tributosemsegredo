@@ -10,6 +10,7 @@
 ## Institucional
 
 - [Sobre](https://tributosemsegredo.com.br/sobre.html)
+- [Contato](https://tributosemsegredo.com.br/contato.html)
 - [Política de Privacidade](https://tributosemsegredo.com.br/politica-de-privacidade.html)
 - [Termos de Uso](https://tributosemsegredo.com.br/termos-de-uso.html)
 - [Política Editorial](https://tributosemsegredo.com.br/politica-editorial.html)
