@@ -1,0 +1,15 @@
+# Tributo Sem Segredo
+
+> Site brasileiro de conteúdo informativo sobre o sistema tributário brasileiro, em linguagem simples, com fontes oficiais. Todo o conteúdo é informativo e não substitui a análise de um caso concreto por um profissional.
+
+## Artigos
+
+- [Reforma tributária em 2027: o que começa a valer de verdade](https://tributosemsegredo.com.br/reforma-tributaria-2027.html): Em 2027, PIS e Cofins são substituídos pela CBS, começa o Imposto Seletivo e a transição do IBS avança. Veja o que muda em 2027, o que fica para depois e o cronograma completo da EC 132/2023.
+- [CBS e IBS na nota fiscal: por que apareceram dois impostos novos na sua nota](https://tributosemsegredo.com.br/cbs-ibs-nota-fiscal.html): Desde 2026 as notas fiscais destacam 0,9% de CBS e 0,1% de IBS, sem aumento de carga. Entenda o que é esse destaque, o que muda em 2027 e o que o consumidor e a empresa precisam saber.
+
+## Institucional
+
+- [Sobre](https://tributosemsegredo.com.br/sobre.html)
+- [Política de Privacidade](https://tributosemsegredo.com.br/politica-de-privacidade.html)
+- [Termos de Uso](https://tributosemsegredo.com.br/termos-de-uso.html)
+- [Política Editorial](https://tributosemsegredo.com.br/politica-editorial.html)

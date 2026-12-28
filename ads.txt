@@ -1,0 +1,4 @@
+# ads.txt — Tributo Sem Segredo
+# ESPAÇO RESERVADO: a linha do editor (google.com, pub-XXXX, DIRECT, ...) será inserida
+# somente após a aprovação do site no Google AdSense, no lançamento.
+# Não incluir nenhum código de editor antes da aprovação.
