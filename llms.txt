@@ -2,6 +2,10 @@
 
 > Site brasileiro de conteúdo informativo sobre o sistema tributário brasileiro, em linguagem simples, com fontes oficiais. Todo o conteúdo é informativo e não substitui a análise de um caso concreto por um profissional.
 
+## Ferramentas
+
+- [Linha do tempo da reforma tributária (2026–2033)](https://tributosemsegredo.com.br/linha-do-tempo-reforma.html): A transição da reforma do consumo ano a ano, com os percentuais oficiais da EC 132/2023 e da LC 214/2025: CBS substituindo PIS/Cofins, IBS subindo de 0,1% a 100% e a extinção de ICMS e ISS em 2033.
+
 ## Artigos
 
 - [Reforma tributária em 2027: o que começa a valer de verdade](https://tributosemsegredo.com.br/reforma-tributaria-2027.html): Em 2027, PIS e Cofins são substituídos pela CBS, começa o Imposto Seletivo e a transição do IBS avança. Veja o que muda em 2027, o que fica para depois e o cronograma completo da EC 132/2023.
