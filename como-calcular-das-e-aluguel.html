@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Como calcular o DAS e a nota de aluguel: passo a passo com exemplos resolvidos</title>
+<meta name="description" content="A conta por trás das duas notas: o DAS do Simples Nacional (RBT12, faixa, alíquota efetiva) e o IBS/CBS da nota de aluguel (base, redutor social de R$ 600, redução de 70%), com exemplos resolvidos número a número e a memória de cálculo completa.">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://tributosemsegredo.com.br/como-calcular-das-e-aluguel.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tributo Sem Segredo">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Como calcular o DAS e a nota de aluguel: passo a passo com exemplos">
+<meta property="og:description" content="O DAS do Simples e o IBS/CBS do aluguel calculados número a número: três exemplos resolvidos com a memória de cálculo completa.">
+<meta property="og:url" content="https://tributosemsegredo.com.br/como-calcular-das-e-aluguel.html">
+<meta property="og:image" content="https://tributosemsegredo.com.br/img/como-calcular.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tributosemsegredo.com.br/img/como-calcular.webp">
+<meta name="twitter:title" content="Como calcular o DAS e a nota de aluguel">
+<meta name="twitter:description" content="Passo a passo com exemplos resolvidos: alíquota efetiva do Simples e IBS/CBS do aluguel com redutor social e redução de 70%.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Como calcular o DAS e a nota de aluguel: passo a passo com exemplos resolvidos",
+  "description": "A conta por trás das duas notas: o DAS do Simples Nacional (RBT12, faixa, alíquota efetiva) e o IBS/CBS da nota de aluguel (base, redutor social de R$ 600, redução de 70%), com exemplos resolvidos número a número e a memória de cálculo completa.",
+  "inLanguage": "pt-BR",
+  "author": {
+    "@type": "Organization",
+    "name": "Tributo Sem Segredo",
+    "url": "https://tributosemsegredo.com.br/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Tributo Sem Segredo",
+    "url": "https://tributosemsegredo.com.br/"
+  },
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": "https://tributosemsegredo.com.br/como-calcular-das-e-aluguel.html",
+  "image": "https://tributosemsegredo.com.br/img/como-calcular.webp"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Por que a alíquota efetiva do Simples é menor que a da tabela?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Por causa da parcela a deduzir. A fórmula do art. 18 da LC 123/2006 — (receita de 12 meses × alíquota da faixa − parcela a deduzir) ÷ receita de 12 meses — suaviza a subida de faixa: quem acabou de entrar numa faixa maior não paga a alíquota cheia sobre tudo. No exemplo desta página, a alíquota da tabela era 10,70% e a efetiva saiu 8,20%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O IBS e a CBS do aluguel são cobrados por fora do valor da nota?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A nota de aluguel registra o valor da locação, e o IBS e a CBS são calculados sobre a base (valor, menos as exclusões e o redutor social, quando houver) e destacados na nota. Quem paga o imposto é o locador, contribuinte da operação; o inquilino paga o aluguel contratado. Se o imposto entra no preço do aluguel é uma decisão comercial do contrato, não uma soma automática na nota."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Condomínio entra na base de cálculo do IBS e da CBS do aluguel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O art. 255, § 2º, da LC 214/2025 tira da base da locação os tributos e emolumentos incidentes sobre o imóvel e as despesas de condomínio. Se o inquilino paga R$ 10.000 de aluguel e R$ 1.200 de condomínio, a base é R$ 10.000 — e, se o condomínio estiver embutido no valor recebido, ele é separado antes da conta, como no exemplo 3 desta página."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vale a pena a opção de 3,65% dos contratos antigos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende da conta. A opção do art. 487 da LC 214/2025 troca a conta normal por 3,65% sobre a receita bruta recebida — sem redutor social e sem créditos, com pagamento definitivo. No aluguel residencial com redutor, a conta normal de 2027 sai a 3,15% sobre uma base já reduzida, o que costuma ser menos que 3,65% sobre o valor cheio. No comercial de valor alto, a comparação muda. Só dá para decidir comparando os dois resultados com os números do contrato — a calculadora da nota de aluguel mostra os dois."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Esses exemplos valem para o meu caso?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os exemplos usam as regras e as alíquotas de referência de 2027 (CBS de 10,4% e IBS de 0,1%) e valores redondos, para a conta ficar visível. O seu caso pode ter créditos de IBS/CBS, retenções, copropriedade ou particularidades do contrato que mudam o resultado. Use os exemplos e as calculadoras para entender e estimar — a apuração que vale é a do sistema oficial, conferida com o seu contador."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <a class="logo" href="index.html">Tributo <span>Sem Segredo</span></a>
+      <div class="tagline">Impostos explicados em linguagem simples</div>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="index.html#artigos">Artigos</a></li>
+      <li><a href="index.html#temas">Temas</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<article class="post">
+<h1>Como calcular o DAS e a nota de aluguel: passo a passo com exemplos resolvidos</h1>
+<p class="byline">Por <strong>Giordhan Nogueira Reis</strong>, advogado (OAB/BA 26.498) · Publicado em 30 de dezembro de 2026 · Conteúdo informativo, sempre com fontes oficiais</p>
+<p class="post-meta">Tema: Simples e MEI · Nota fiscal · Fontes oficiais conferidas em 30 de dezembro de 2026</p>
+
+<p>Tabela sem conta é meia explicação. Esta página faz o caminho inteiro, número a número, das duas contas que passaram a andar juntas na vida de quem emite nota: o <strong>DAS do Simples Nacional</strong>, que sai da receita dos últimos 12 meses, e o <strong>IBS/CBS da nota de aluguel</strong>, a conta nova da reforma tributária, com base, redutor social e redução de alíquota. São três exemplos resolvidos — um de cada conta e um de cada tipo de aluguel — com a memória de cálculo aberta, para você conferir cada passo. As tabelas usadas estão na página de <a href="tabelas-de-calculo.html">tabelas de cálculo</a>; as contas automáticas, nas calculadoras do <a href="calculadora-simples-nacional.html">Simples</a> e da <a href="calculadora-nota-aluguel.html">nota de aluguel</a>.</p>
+
+<div style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:16px;margin:16px 0">
+<p style="margin:0 0 8px"><strong>Resumo rápido</strong></p>
+<ul style="margin:0">
+<li>O DAS sai em 3 movimentos: achar a faixa pela receita de 12 meses, calcular a alíquota efetiva com a parcela a deduzir e aplicar a efetiva sobre a receita do mês.</li>
+<li>A nota de aluguel sai em 4 movimentos: partir do valor do aluguel, tirar o que não é base (condomínio e tributos do imóvel), deduzir o redutor social de R$ 600 se for residencial e aplicar as alíquotas já reduzidas em 70%.</li>
+<li>Em 2027, a conta do aluguel usa CBS efetiva de 3,12% e IBS efetivo de 0,03% sobre a base.</li>
+<li>Exemplo-resumo: aluguel residencial de R$ 3.000 paga R$ 75,60 de IBS/CBS; DAS de um comércio com R$ 900 mil em 12 meses e R$ 80 mil no mês sai R$ 6.560,00.</li>
+</ul>
+<p style="margin:12px 0 0"><strong>Ouça este artigo</strong></p>
+<audio controls preload="none" src="audio/como-calcular-das-e-aluguel.mp3" style="width:100%"></audio>
+</div>
+
+<img class="post-cover" src="img/como-calcular.webp" alt="Calculadora e memória de cálculo do DAS do Simples Nacional e do IBS e CBS da nota de aluguel" width="1200" height="630" loading="eager" fetchpriority="high" style="max-width:100%;height:auto">
+
+<h2>Conta 1 — O DAS do Simples Nacional</h2>
+<p>A fórmula é uma só, a do art. 18 da Lei Complementar nº 123/2006:</p>
+<p style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:14px 16px"><strong>Alíquota efetiva = (receita de 12 meses × alíquota da faixa − parcela a deduzir) ÷ receita de 12 meses</strong><br><strong>DAS do mês = receita do mês × alíquota efetiva</strong></p>
+
+<h3>O passo a passo</h3>
+<ol>
+<li><strong>Some a receita dos últimos 12 meses</strong> (a RBT12): é o faturamento dos 12 meses anteriores ao mês da conta, não o do ano-calendário.</li>
+<li><strong>Ache o anexo e a faixa:</strong> o anexo vem da atividade (comércio é o I, indústria o II, serviços o III, IV ou V); a faixa vem da RBT12, na tabela do anexo.</li>
+<li><strong>Calcule a alíquota efetiva</strong> com a fórmula acima, usando a alíquota nominal e a parcela a deduzir da faixa.</li>
+<li><strong>Aplique a efetiva sobre a receita do mês:</strong> o resultado é o DAS estimado daquele mês.</li>
+<li><strong>Confira os avisos:</strong> receita misturada se apura por anexo; no Anexo IV a CPP fica fora do DAS; acima de R$ 3,6 milhões em 12 meses, ICMS/ISS podem sair da guia pelo sublimite.</li>
+</ol>
+
+<h3>Exemplo 1 resolvido — comércio no Anexo I</h3>
+<p>Uma loja faturou <strong>R$ 900.000</strong> nos últimos 12 meses e <strong>R$ 80.000</strong> no mês. Memória de cálculo:</p>
+<div style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:14px 16px">
+<p style="margin:0 0 6px">1. Anexo I (comércio), RBT12 de R$ 900.000 → <strong>4ª faixa</strong>: alíquota nominal de <strong>10,70%</strong> e parcela a deduzir de <strong>R$ 22.500</strong>.</p>
+<p style="margin:0 0 6px">2. Alíquota efetiva = (900.000 × 10,70% − 22.500) ÷ 900.000 = (96.300 − 22.500) ÷ 900.000 = 73.800 ÷ 900.000 = <strong>8,20%</strong>.</p>
+<p style="margin:0">3. DAS do mês = 80.000 × 8,20% = <strong>R$ 6.560,00</strong>.</p>
+</div>
+<p>Repare no efeito da parcela a deduzir: a tabela dizia 10,70%, mas a empresa paga 8,20%. É assim que a lei evita o salto brusco de imposto quando a empresa muda de faixa.</p>
+
+<h2>Conta 2 — O IBS e a CBS da nota de aluguel</h2>
+<p>A nota é a NFS-e de locação (código 99.03.01), sem ISS, obrigatória a partir de 1º de março de 2027 para a empresa locadora e para a pessoa física contribuinte. O imposto é devido <strong>em cada pagamento</strong> do aluguel (LC 214/2025, art. 254). A conta tem quatro movimentos:</p>
+<ol>
+<li><strong>Parta do valor da locação</strong> — é ele que entra na nota.</li>
+<li><strong>Tire o que não é base:</strong> tributos e emolumentos incidentes sobre o imóvel e as despesas de condomínio não entram na base de cálculo (art. 255, § 2º). Se vierem embutidos no valor recebido, separe antes de calcular.</li>
+<li><strong>Deduza o redutor social, se for residencial:</strong> R$ 600 por mês, por imóvel, até o limite da base (art. 260). Aluguel comercial não tem redutor.</li>
+<li><strong>Aplique as alíquotas reduzidas:</strong> em 2027, a referência é CBS de 10,4% e IBS de 0,1%; com a redução de 70% da locação (art. 261, parágrafo único), as efetivas são <strong>CBS de 3,12%</strong> e <strong>IBS de 0,03%</strong> sobre a base.</li>
+</ol>
+
+<h3>Exemplo 2 resolvido — aluguel residencial, locador pessoa física contribuinte</h3>
+<p>Uma pessoa física enquadrada como contribuinte (mais de 3 imóveis e receita acima do limite no ano anterior) recebe <strong>R$ 3.000</strong> de aluguel residencial no mês, sem condomínio embutido. Memória de cálculo:</p>
+<div style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:14px 16px">
+<p style="margin:0 0 6px">1. Valor da locação: <strong>R$ 3.000,00</strong>. Exclusões da base: R$ 0.</p>
+<p style="margin:0 0 6px">2. Redutor social (residencial): − R$ 600,00 → <strong>base de cálculo: R$ 2.400,00</strong>.</p>
+<p style="margin:0 0 6px">3. CBS = 2.400 × 3,12% = <strong>R$ 74,88</strong>. IBS = 2.400 × 0,03% = <strong>R$ 0,72</strong>.</p>
+<p style="margin:0">4. IBS + CBS destacados na nota: <strong>R$ 75,60</strong>.</p>
+</div>
+<p>Sem o redutor social, a conta seria sobre os R$ 3.000 cheios e daria R$ 94,50. O redutor existe justamente para aliviar o aluguel de moradia — e só vale no residencial.</p>
+
+<h3>Exemplo 3 resolvido — aluguel comercial, locadora pessoa jurídica</h3>
+<p>Uma empresa aluga uma sala comercial por <strong>R$ 10.000</strong> no mês, e o inquilino paga junto <strong>R$ 1.200</strong> de condomínio. Memória de cálculo:</p>
+<div style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:14px 16px">
+<p style="margin:0 0 6px">1. Valor recebido: R$ 11.200. Exclusões da base: condomínio de R$ 1.200 → <strong>base de cálculo: R$ 10.000,00</strong>.</p>
+<p style="margin:0 0 6px">2. Redutor social: não há — o imóvel não é residencial.</p>
+<p style="margin:0 0 6px">3. CBS = 10.000 × 3,12% = <strong>R$ 312,00</strong>. IBS = 10.000 × 0,03% = <strong>R$ 3,00</strong>.</p>
+<p style="margin:0">4. IBS + CBS destacados na nota: <strong>R$ 315,00</strong>.</p>
+</div>
+<p>Se o condomínio entrasse na base por engano, o imposto subiria para R$ 352,80 — R$ 37,80 a mais por mês, pagos à toa. Separar o condomínio antes da conta é o detalhe que mais vale dinheiro nesta nota.</p>
+
+<div class="callout"><strong>E o contrato antigo, da opção de 3,65%?</strong> Quem tem contrato por prazo determinado firmado até 16/01/2025 pode optar por recolher 3,65% sobre a receita bruta recebida (LC 214/2025, art. 487), sem redutor social e sem créditos. Num aluguel de R$ 5.000, seriam R$ 182,50 por mês. Comparando com os exemplos acima, a conta normal de 2027 (3,15% sobre a base, que no residencial ainda cai pelo redutor) tende a sair menor — a opção protege sobretudo quem prefere a simplicidade do percentual único. A <a href="calculadora-nota-aluguel.html">calculadora da nota de aluguel</a> mostra os dois resultados lado a lado.</div>
+
+<div class="callout"><strong>Temporada não é esta conta.</strong> Aluguel residencial por até 90 dias seguidos segue as regras dos serviços de hotelaria (LC 214/2025, art. 253): a redução de alíquota é de 40%, não de 70%, e não há redutor social. Quem aluga por temporada precisa de outra conta — e ela não está nesta página.</div>
+
+<h2>Perguntas frequentes</h2>
+<div class="faq">
+    <div class="faq-item">
+      <h3>Por que a alíquota efetiva do Simples é menor que a da tabela?</h3>
+      <p>Por causa da parcela a deduzir. A fórmula do art. 18 da LC 123/2006 — (receita de 12 meses × alíquota da faixa − parcela a deduzir) ÷ receita de 12 meses — suaviza a subida de faixa: quem acabou de entrar numa faixa maior não paga a alíquota cheia sobre tudo. No exemplo desta página, a alíquota da tabela era 10,70% e a efetiva saiu 8,20%.</p>
+    </div>
+    <div class="faq-item">
+      <h3>O IBS e a CBS do aluguel são cobrados por fora do valor da nota?</h3>
+      <p>A nota de aluguel registra o valor da locação, e o IBS e a CBS são calculados sobre a base (valor, menos as exclusões e o redutor social, quando houver) e destacados na nota. Quem paga o imposto é o locador, contribuinte da operação; o inquilino paga o aluguel contratado. Se o imposto entra no preço do aluguel é uma decisão comercial do contrato, não uma soma automática na nota.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Condomínio entra na base de cálculo do IBS e da CBS do aluguel?</h3>
+      <p>Não. O art. 255, § 2º, da LC 214/2025 tira da base da locação os tributos e emolumentos incidentes sobre o imóvel e as despesas de condomínio. Se o inquilino paga R$ 10.000 de aluguel e R$ 1.200 de condomínio, a base é R$ 10.000 — e, se o condomínio estiver embutido no valor recebido, ele é separado antes da conta, como no exemplo 3 desta página.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Vale a pena a opção de 3,65% dos contratos antigos?</h3>
+      <p>Depende da conta. A opção do art. 487 da LC 214/2025 troca a conta normal por 3,65% sobre a receita bruta recebida — sem redutor social e sem créditos, com pagamento definitivo. No aluguel residencial com redutor, a conta normal de 2027 sai a 3,15% sobre uma base já reduzida, o que costuma ser menos que 3,65% sobre o valor cheio. No comercial de valor alto, a comparação muda. Só dá para decidir comparando os dois resultados com os números do contrato — a calculadora da nota de aluguel mostra os dois.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Esses exemplos valem para o meu caso?</h3>
+      <p>Os exemplos usam as regras e as alíquotas de referência de 2027 (CBS de 10,4% e IBS de 0,1%) e valores redondos, para a conta ficar visível. O seu caso pode ter créditos de IBS/CBS, retenções, copropriedade ou particularidades do contrato que mudam o resultado. Use os exemplos e as calculadoras para entender e estimar — a apuração que vale é a do sistema oficial, conferida com o seu contador.</p>
+    </div>
+</div>
+
+<div class="sources">
+  <h2>Fontes oficiais</h2>
+  <ul>
+<li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm" rel="noopener" target="_blank">Lei Complementar nº 123/2006</a> — art. 18 e Anexos I a V (Planalto).</li>
+<li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" rel="noopener" target="_blank">Lei Complementar nº 214/2025</a> — arts. 253 (temporada), 254 (fato gerador no pagamento), 255 (base e exclusões), 260 (redutor social), 261 (redução de 70%) e 487 (opção de 3,65%), com as alterações da LC 227/2026 (Planalto).</li>
+<li>Resolução SF nº 61/2026 e Comunicado Conjunto RFB/CGIBS de 23/12/2026 — alíquotas de referência de 2027 (CBS de 10,4% e IBS de 0,1%) e início da cobrança em 1º de março de 2027.</li>
+  </ul>
+  <p>Fontes conferidas em 30 de dezembro de 2026. As alíquotas de referência dos anos seguintes mudam com a transição da reforma (2028 em diante): confira sempre o ano da conta.</p>
+</div>
+
+<div class="leia-tambem">
+  <h2>Leia também</h2>
+  <ul>
+<li><a href="tabelas-de-calculo.html">Tabelas de cálculo: Simples Nacional completo e a referência da nota de aluguel</a></li>
+<li><a href="calculadora-nota-aluguel.html">Calculadora da nota de aluguel: IBS e CBS estimados, com a memória de cálculo</a></li>
+<li><a href="calculadora-simples-nacional.html">Calculadora do Simples Nacional: simule a alíquota efetiva e o DAS</a></li>
+<li><a href="como-emitir-nfse.html">Como emitir NFS-e: o passo a passo no emissor nacional e no aplicativo</a></li>
+  </ul>
+</div>
+
+<aside class="autor-box" style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:16px;margin:22px 0">
+<p style="margin:0"><strong>Sobre o autor:</strong> Giordhan Nogueira Reis é advogado (OAB/BA 26.498), com atuação em Direito Tributário em Porto Seguro/BA e atendimento 100% virtual. É o responsável editorial deste site: pesquisa cada tema nas fontes oficiais, escreve e revisa os artigos. <a href="autor.html">Conheça o autor, o projeto e o método editorial</a>.</p>
+</aside>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>Tributo Sem Segredo</h4>
+      <p>Conteúdo informativo sobre impostos e tributos<br>em linguagem simples.</p>
+    </div>
+    <div>
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#artigos">Artigos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+        <li><a href="termos-de-uso.html">Termos de Uso</a></li>
+        <li><a href="politica-editorial.html">Política Editorial</a></li>
+        <li><a href="contato.html">Fale conosco</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-aviso">
+    Conteúdo informativo. Não constitui aconselhamento jurídico ou contábil individual. Em caso de dúvida sobre os seus impostos, procure os canais oficiais da Receita Federal ou um profissional de sua confiança.
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora da nota de aluguel: IBS e CBS estimados, com enquadramento da pessoa física</title>
+<meta name="description" content="Simule o IBS e a CBS da NFS-e de locação de imóveis (código 99.03.01): base de cálculo, redutor social de R$ 600 no residencial, redução de 70% nas alíquotas e a memória de cálculo — e verifique se a pessoa física se enquadra como contribuinte. No navegador, sem coletar dados.">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://tributosemsegredo.com.br/calculadora-nota-aluguel.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tributo Sem Segredo">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Calculadora da nota de aluguel: IBS e CBS estimados">
+<meta property="og:description" content="A conta da NFS-e de locação com a memória aberta: base, redutor social, redução de 70% e o enquadramento da pessoa física — sem enviar dado nenhum.">
+<meta property="og:url" content="https://tributosemsegredo.com.br/calculadora-nota-aluguel.html">
+<meta property="og:image" content="https://tributosemsegredo.com.br/img/calculadora-aluguel.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calculadora da nota de aluguel: IBS e CBS estimados">
+<meta name="twitter:description" content="Simule a conta da NFS-e de locação (99.03.01) com a memória de cálculo e verifique o enquadramento da pessoa física.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Calculadora da nota de aluguel: IBS e CBS estimados, com enquadramento da pessoa física","description":"Ferramenta educativa que estima o IBS e a CBS da NFS-e de locação de imóveis pelas regras da LC 214/2025 (base do art. 255, redutor social do art. 260 e redução de 70% do art. 261), com as alíquotas de referência de 2027, e verifica o enquadramento da pessoa física do art. 251. Roda no navegador do visitante, sem coletar dados.","inLanguage":"pt-BR","author":{"@type":"Person","name":"Giordhan Nogueira Reis","jobTitle":"Advogado","description":"Advogado, OAB/BA 26.498, Porto Seguro/BA"},"publisher":{"@type":"Organization","name":"Tributo Sem Segredo","url":"https://tributosemsegredo.com.br/"}}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O valor que a calculadora mostra é o imposto que vou pagar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É uma estimativa pela regra geral da LC 214/2025, com as alíquotas de referência de 2027 (CBS de 10,4% e IBS de 0,1%, reduzidas em 70% na locação). A apuração real considera também os créditos de IBS e CBS do locador e as regras do ano da conta — e é feita nos sistemas oficiais. Use a calculadora para planejar e conferir a ordem de grandeza."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sou pessoa física e alugo dois imóveis. Preciso emitir a nota de aluguel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Em regra, não. A pessoa física só é contribuinte do regime regular na locação quando, no ano anterior, a receita de aluguéis passou do limite legal (R$ 240 mil corrigidos pelo IPCA) e envolveu mais de 3 imóveis distintos — as duas condições juntas (LC 214/2025, art. 251, § 1º, I). Com dois imóveis, a segunda condição já não se cumpre. O bloco de enquadramento desta página faz essa verificação."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Minha empresa é do Simples Nacional. Como fica a nota do aluguel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A empresa do Simples também emite a NFS-e de locação a partir de 1º de março de 2027, mas o IBS e a CBS dela estão dentro do DAS, recolhidos junto com os demais tributos do regime — não há a conta separada desta calculadora. Para estimar o DAS, use a calculadora do Simples Nacional deste site."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A calculadora guarda os números que eu digito?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. A conta roda inteira no seu navegador: nada é enviado, gravado ou compartilhado. Fechou a página, os números somem com ela."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <a class="logo" href="index.html">Tributo <span>Sem Segredo</span></a>
+      <div class="tagline">Impostos explicados em linguagem simples</div>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="index.html#artigos">Artigos</a></li>
+      <li><a href="index.html#temas">Temas</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<article class="post">
+<h1>Calculadora da nota de aluguel: IBS e CBS estimados, com a memória de cálculo</h1>
+<p class="byline">Por <strong>Giordhan Nogueira Reis</strong>, advogado (OAB/BA 26.498) · Publicado em 30 de dezembro de 2026 · Regras da LC 214/2025 conferidas no Planalto em 30 de dezembro de 2026</p>
+<p class="post-meta">Tema: Nota fiscal · Ferramenta informativa — roda no seu navegador, sem coletar nenhum dado</p>
+
+<p>A partir de 1º de março de 2027, o aluguel de imóvel de empresa e de pessoa física contribuinte sai com uma nota própria — a <strong>NFS-e de locação</strong> (código 99.03.01), sem ISS e com o IBS e a CBS calculados por uma regra própria: base sem condomínio, redutor social no residencial e alíquotas reduzidas em 70%. Esta calculadora faz essa conta com a memória aberta e, antes dela, verifica a pergunta que vem primeiro para a pessoa física: <strong>você é contribuinte?</strong></p>
+
+<div style="background:#fff8e6;border:1px solid #e6c87a;border-radius:10px;padding:14px 16px;margin:16px 0">
+<p style="margin:0"><strong>Antes de usar:</strong> isto é uma <strong>simulação educativa, sem valor fiscal</strong>. Os valores usam as alíquotas de referência de <strong>2027</strong> (CBS de 10,4% e IBS de 0,1%) e a regra geral da locação — sem créditos de IBS/CBS, sem a opção de 3,65% dos contratos antigos salvo se você marcá-la, e sem a regra da temporada curta (até 90 dias), que segue a hotelaria. A apuração que vale é a dos sistemas oficiais, com o seu contador.</p>
+</div>
+
+<h2>1. Pessoa física: você se enquadra como contribuinte?</h2>
+<p>A pessoa física só entra no regime regular do IBS e da CBS pela locação se, <strong>no ano anterior</strong>, as duas condições aconteceram juntas: receita de aluguéis acima do limite legal <strong>e</strong> mais de 3 imóveis distintos alugados (LC 214/2025, art. 251, § 1º, I). Confira:</p>
+
+<div style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:18px;margin:16px 0">
+<label for="receitaAno" style="display:block;font-weight:700;margin:0 0 6px">Receita de aluguéis no ano anterior (R$)</label>
+<input id="receitaAno" type="text" inputmode="decimal" placeholder="Ex.: 300.000" style="width:100%;padding:10px;border:1px solid #b9c2d4;border-radius:8px;font-size:1rem">
+<label for="nImoveis" style="display:block;font-weight:700;margin:16px 0 6px">Quantos imóveis distintos foram alugados?</label>
+<input id="nImoveis" type="text" inputmode="numeric" placeholder="Ex.: 4" style="width:100%;padding:10px;border:1px solid #b9c2d4;border-radius:8px;font-size:1rem">
+<label for="limite" style="display:block;font-weight:700;margin:16px 0 6px">Limite legal vigente (R$)</label>
+<input id="limite" type="text" inputmode="decimal" value="260.500" style="width:100%;padding:10px;border:1px solid #b9c2d4;border-radius:8px;font-size:1rem">
+<p style="margin:6px 0 0;font-size:.92rem">A lei fala em R$ 240 mil, corrigidos mensalmente pelo IPCA desde janeiro de 2025. A referência divulgada pela Receita até outubro de 2026 era R$ 260,5 mil — se o valor vigente no seu ano for outro, ajuste o campo.</p>
+<button type="button" onclick="enquadrar()" style="margin-top:18px;padding:12px 20px;border-radius:8px;border:1px solid #0A2463;background:#0A2463;color:#fff;font-weight:700;font-size:1rem;cursor:pointer;width:100%">Verificar o enquadramento</button>
+<div id="resultadoPF" style="margin-top:18px"></div>
+</div>
+<p style="font-size:.92rem">Detalhe da lei: quem não era contribuinte no ano anterior, mas no ano corrente passa do limite em mais de 20%, também vira contribuinte já nesse ano (art. 251, § 2º, II). Ficou perto da linha? Confira com o seu contador.</p>
+
+<h2>2. A conta da nota do mês</h2>
+<div style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:18px;margin:16px 0">
+<label for="locador" style="display:block;font-weight:700;margin:0 0 6px">Quem é o locador?</label>
+<select id="locador" style="width:100%;padding:10px;border:1px solid #b9c2d4;border-radius:8px;font-size:1rem">
+<option value="pf">Pessoa física contribuinte (enquadrada no bloco 1)</option>
+<option value="pj">Empresa no regime regular (Lucro Presumido ou Real)</option>
+<option value="simples">Empresa no Simples Nacional</option>
+</select>
+<label for="totalRecebido" style="display:block;font-weight:700;margin:16px 0 6px">Valor total recebido no mês (R$)</label>
+<input id="totalRecebido" type="text" inputmode="decimal" placeholder="Ex.: 11.200" style="width:100%;padding:10px;border:1px solid #b9c2d4;border-radius:8px;font-size:1rem">
+<p style="margin:6px 0 0;font-size:.92rem">O aluguel do mês, somado ao condomínio e aos tributos do imóvel, se eles forem cobrados junto do inquilino.</p>
+<label for="exclusoes" style="display:block;font-weight:700;margin:16px 0 6px">Desse total, quanto é condomínio e tributos/emolumentos do imóvel? (R$)</label>
+<input id="exclusoes" type="text" inputmode="decimal" placeholder="Ex.: 1.200" style="width:100%;padding:10px;border:1px solid #b9c2d4;border-radius:8px;font-size:1rem">
+<p style="margin:6px 0 0;font-size:.92rem">Esses valores não entram na base de cálculo (art. 255, § 2º). Se nada é cobrado junto, deixe zero.</p>
+<label for="uso" style="display:block;font-weight:700;margin:16px 0 6px">Uso do imóvel</label>
+<select id="uso" style="width:100%;padding:10px;border:1px solid #b9c2d4;border-radius:8px;font-size:1rem">
+<option value="residencial">Residencial (tem redutor social)</option>
+<option value="nao-residencial">Não residencial — comercial, sala, galpão (sem redutor social)</option>
+</select>
+<label for="redutor" style="display:block;font-weight:700;margin:16px 0 6px">Redutor social (R$/mês)</label>
+<input id="redutor" type="text" inputmode="decimal" value="600" style="width:100%;padding:10px;border:1px solid #b9c2d4;border-radius:8px;font-size:1rem">
+<p style="margin:6px 0 0;font-size:.92rem">Valor da lei (art. 260), corrigido mensalmente pelo IPCA. Se souber o valor corrigido do seu mês, ajuste o campo.</p>
+<label style="display:block;margin:16px 0 0;font-weight:700"><input type="checkbox" id="opcao487"> Contrato por prazo determinado firmado até 16/01/2025, com opção pelos 3,65%</label>
+<p style="margin:6px 0 0;font-size:.92rem">A opção do art. 487 troca a conta inteira por 3,65% sobre a receita bruta recebida — sem redutor social e sem créditos. Marque para comparar.</p>
+<button type="button" onclick="calcular()" style="margin-top:18px;padding:12px 20px;border-radius:8px;border:1px solid #0A2463;background:#0A2463;color:#fff;font-weight:700;font-size:1rem;cursor:pointer;width:100%">Calcular o IBS e a CBS da nota</button>
+<div id="resultado" style="margin-top:18px"></div>
+</div>
+
+<h2>Como a conta é feita</h2>
+<p>A regra é a do Capítulo V da Lei Complementar nº 214/2025, com as alíquotas de referência de 2027:</p>
+<p style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:14px 16px"><strong>Base = valor recebido − condomínio e tributos do imóvel − redutor social (se residencial)</strong><br><strong>CBS = base × 3,12%</strong> (10,4% com a redução de 70%) · <strong>IBS = base × 0,03%</strong> (0,1% com a redução de 70%)</p>
+<p>O exemplo do guia, com a conta aberta: aluguel residencial de R$ 3.000, sem condomínio embutido. Base: 3.000 − 600 (redutor social) = <strong>R$ 2.400</strong>. CBS: 2.400 × 3,12% = <strong>R$ 74,88</strong>. IBS: 2.400 × 0,03% = <strong>R$ 0,72</strong>. Total destacado na nota: <strong>R$ 75,60</strong>. O passo a passo completo, com mais dois exemplos (comercial e DAS), está no <a href="como-calcular-das-e-aluguel.html">guia de como calcular</a>; as regras, uma a uma, na página de <a href="tabelas-de-calculo.html">tabelas de cálculo</a>.</p>
+
+<h2>Quatro avisos antes de confiar no número</h2>
+<ul>
+<li><strong>Créditos ficam fora da estimativa:</strong> o locador do regime regular pode abater créditos de IBS e CBS das suas aquisições. A calculadora mostra o imposto da operação, antes dos créditos — o devido no mês pode ser menor.</li>
+<li><strong>Temporada curta é outra conta:</strong> aluguel residencial por até 90 dias seguidos segue as regras de hotelaria (redução de 40% e sem redutor social). Não use esta calculadora para temporada.</li>
+<li><strong>2027 é o primeiro ano:</strong> as alíquotas de referência mudam ao longo da transição. Esta página calcula com as de 2027; para outro ano, o percentual muda.</li>
+<li><strong>Simples Nacional:</strong> a empresa do Simples emite a nota, mas recolhe o IBS e a CBS dentro do DAS — a conta dela é a da <a href="calculadora-simples-nacional.html">calculadora do Simples Nacional</a>.</li>
+</ul>
+
+<h2>Perguntas frequentes</h2>
+<div class="faq">
+    <div class="faq-item">
+      <h3>O valor que a calculadora mostra é o imposto que vou pagar?</h3>
+      <p>É uma estimativa pela regra geral da LC 214/2025, com as alíquotas de referência de 2027 (CBS de 10,4% e IBS de 0,1%, reduzidas em 70% na locação). A apuração real considera também os créditos de IBS e CBS do locador e as regras do ano da conta — e é feita nos sistemas oficiais. Use a calculadora para planejar e conferir a ordem de grandeza.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Sou pessoa física e alugo dois imóveis. Preciso emitir a nota de aluguel?</h3>
+      <p>Em regra, não. A pessoa física só é contribuinte do regime regular na locação quando, no ano anterior, a receita de aluguéis passou do limite legal (R$ 240 mil corrigidos pelo IPCA) e envolveu mais de 3 imóveis distintos — as duas condições juntas (LC 214/2025, art. 251, § 1º, I). Com dois imóveis, a segunda condição já não se cumpre. O bloco de enquadramento desta página faz essa verificação.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Minha empresa é do Simples Nacional. Como fica a nota do aluguel?</h3>
+      <p>A empresa do Simples também emite a NFS-e de locação a partir de 1º de março de 2027, mas o IBS e a CBS dela estão dentro do DAS, recolhidos junto com os demais tributos do regime — não há a conta separada desta calculadora. Para estimar o DAS, use a calculadora do Simples Nacional deste site.</p>
+    </div>
+    <div class="faq-item">
+      <h3>A calculadora guarda os números que eu digito?</h3>
+      <p>Não. A conta roda inteira no seu navegador: nada é enviado, gravado ou compartilhado. Fechou a página, os números somem com ela.</p>
+    </div>
+</div>
+
+<div class="sources">
+  <h2>Fontes oficiais</h2>
+  <ul>
+<li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" rel="noopener" target="_blank">Lei Complementar nº 214/2025</a> — arts. 251 (enquadramento da pessoa física), 254 (fato gerador no pagamento), 255 (base e exclusões), 260 (redutor social), 261 (redução de 70%) e 487 (opção de 3,65%), com as alterações da LC 227/2026 (Planalto).</li>
+<li>Nota Técnica SE/CGNFS-e nº 009 — código 99.03.01 (locação de bens imóveis) da NFS-e (Sistema Nacional da NFS-e).</li>
+<li>Ato Conjunto RFB/CGIBS nº 4/2026, com a redação do Ato Conjunto nº 27, de 22/12/2026 — obrigatoriedade da NFS-e de locação a partir de 1º de março de 2027.</li>
+<li>Resolução SF nº 61/2026 e Comunicado Conjunto RFB/CGIBS de 23/12/2026 — alíquotas de referência de 2027 (CBS de 10,4% e IBS de 0,1%) e início da cobrança em 1º de março de 2027.</li>
+  </ul>
+  <p>Fontes conferidas em 30 de dezembro de 2026.</p>
+</div>
+
+<div class="leia-tambem">
+  <h2>Leia também</h2>
+  <ul>
+<li><a href="como-calcular-das-e-aluguel.html">Como calcular o DAS e a nota de aluguel: o passo a passo com exemplos</a></li>
+<li><a href="tabelas-de-calculo.html">Tabelas de cálculo: Simples Nacional completo e a referência da nota de aluguel</a></li>
+<li><a href="calculadora-simples-nacional.html">Calculadora do Simples Nacional: simule a alíquota efetiva e o DAS</a></li>
+<li><a href="como-emitir-nfse.html">Como emitir NFS-e: o passo a passo no emissor nacional e no aplicativo</a></li>
+  </ul>
+</div>
+
+<aside class="autor-box" style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:16px;margin:22px 0">
+<p style="margin:0"><strong>Sobre o autor:</strong> Giordhan Nogueira Reis é advogado (OAB/BA 26.498), com atuação em Direito Tributário em Porto Seguro/BA e atendimento 100% virtual. É o responsável editorial deste site: pesquisa cada tema nas fontes oficiais, escreve e revisa os artigos. <a href="autor.html">Conheça o autor, o projeto e o método editorial</a>.</p>
+</aside>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>Tributo Sem Segredo</h4>
+      <p>Conteúdo informativo sobre impostos e tributos<br>em linguagem simples.</p>
+    </div>
+    <div>
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#artigos">Artigos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+        <li><a href="termos-de-uso.html">Termos de Uso</a></li>
+        <li><a href="politica-editorial.html">Política Editorial</a></li>
+        <li><a href="contato.html">Fale conosco</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-aviso">
+    Conteúdo informativo. Não constitui aconselhamento jurídico ou contábil individual. Em caso de dúvida sobre os seus impostos, procure os canais oficiais da Receita Federal ou um profissional de sua confiança.
+  </div>
+</footer>
+<script>
+function parseBR(v) {
+  if (!v) return 0;
+  v = String(v).replace(/[^\d.,-]/g, "");
+  if (v.indexOf(",") >= 0) {
+    v = v.replace(/\./g, "").replace(",", ".");
+  } else if (/^\d{1,3}(\.\d{3})+$/.test(v)) {
+    v = v.replace(/\./g, "");
+  }
+  var n = parseFloat(v);
+  return isNaN(n) ? 0 : n;
+}
+function fmt(n) {
+  return n.toLocaleString("pt-BR", {style: "currency", currency: "BRL"});
+}
+function round2(n) { return Math.round(n * 100) / 100; }
+function enquadrar() {
+  var receita = parseBR(document.getElementById("receitaAno").value);
+  var imoveis = parseInt(document.getElementById("nImoveis").value, 10);
+  var limite = parseBR(document.getElementById("limite").value);
+  var out = document.getElementById("resultadoPF");
+  if (!receita || isNaN(imoveis)) {
+    out.innerHTML = "<p><strong>Faltou número:</strong> informe a receita de aluguéis do ano anterior e a quantidade de imóveis para verificar.</p>";
+    return;
+  }
+  var passaReceita = receita > limite;
+  var passaImoveis = imoveis > 3;
+  if (passaReceita && passaImoveis) {
+    out.innerHTML = "<p><strong>Você se enquadra como contribuinte do regime regular</strong> (LC 214/2025, art. 251, § 1º, I): receita de " + fmt(receita) + " acima do limite de " + fmt(limite) + " <strong>e</strong> " + imoveis + " imóveis distintos (mais de 3). Nesse caso, cada aluguel recebido pede a NFS-e de locação a partir de 1º de março de 2027, com o IBS e a CBS da conta do bloco 2. Confirme o enquadramento com o seu contador — ele define também o seu cadastro como contribuinte.</p>";
+  } else {
+    var motivos = [];
+    if (!passaReceita) motivos.push("a receita de " + fmt(receita) + " não passou do limite de " + fmt(limite));
+    if (!passaImoveis) motivos.push("são " + imoveis + " imóveis distintos (a lei pede mais de 3)");
+    out.innerHTML = "<p><strong>Você não se enquadra como contribuinte pela locação</strong>: " + motivos.join(" e ") + ". As duas condições precisam acontecer juntas (LC 214/2025, art. 251, § 1º, I). Sem o enquadramento, não há IBS/CBS sobre os seus aluguéis nem a NFS-e de locação — o imposto da pessoa física continua sendo o Imposto de Renda, apurado como sempre foi.</p>";
+  }
+}
+function calcular() {
+  var locador = document.getElementById("locador").value;
+  var total = parseBR(document.getElementById("totalRecebido").value);
+  var exclusoes = parseBR(document.getElementById("exclusoes").value);
+  var uso = document.getElementById("uso").value;
+  var redutor = parseBR(document.getElementById("redutor").value);
+  var opcao = document.getElementById("opcao487").checked;
+  var out = document.getElementById("resultado");
+  if (!total) {
+    out.innerHTML = "<p><strong>Faltou número:</strong> informe o valor total recebido no mês para calcular.</p>";
+    return;
+  }
+  if (locador === "simples" && !opcao) {
+    out.innerHTML = "<p><strong>No Simples Nacional, não há esta conta separada:</strong> o IBS e a CBS do aluguel da sua empresa estão dentro do DAS, junto com os demais tributos do regime. A NFS-e de locação é emitida a partir de 1º de março de 2027, sem o destaque separado desta calculadora. Para estimar o DAS com a receita do aluguel, use a <a href=\"calculadora-simples-nacional.html\">calculadora do Simples Nacional</a>.</p>";
+    return;
+  }
+  if (opcao) {
+    var imp487 = round2(total * 0.0365);
+    out.innerHTML = "<p><strong>Opção do art. 487 (contratos antigos):</strong> IBS e CBS de <strong>" + fmt(imp487) + "</strong> no mês.</p>" +
+      "<p>Memória de cálculo: receita bruta recebida de " + fmt(total) + " × 3,65% = " + fmt(imp487) + ". Nesta opção não há redutor social, não há exclusões da base e não há créditos — o pagamento é definitivo (LC 214/2025, art. 487, §§ 2º, 4º, 5º e 7º).</p>";
+    return;
+  }
+  var redAplicado = (uso === "residencial") ? Math.min(redutor, Math.max(0, total - exclusoes)) : 0;
+  var base = Math.max(0, total - exclusoes - redAplicado);
+  var cbs = round2(base * 0.0312);
+  var ibs = round2(base * 0.0003);
+  var soma = round2(cbs + ibs);
+  var linhas = "";
+  linhas += "<p style=\"margin:0 0 6px\">1. Valor recebido: " + fmt(total) + (exclusoes > 0 ? " − condomínio e tributos do imóvel de " + fmt(exclusoes) : "") + (redAplicado > 0 ? " − redutor social de " + fmt(redAplicado) : "") + " = <strong>base de cálculo de " + fmt(base) + "</strong>.</p>";
+  linhas += "<p style=\"margin:0 0 6px\">2. CBS: " + fmt(base) + " × 3,12% (10,4% com a redução de 70%) = <strong>" + fmt(cbs) + "</strong>.</p>";
+  linhas += "<p style=\"margin:0 0 6px\">3. IBS: " + fmt(base) + " × 0,03% (0,1% com a redução de 70%) = <strong>" + fmt(ibs) + "</strong>.</p>";
+  linhas += "<p style=\"margin:0\">4. <strong>IBS + CBS destacados na nota: " + fmt(soma) + "</strong> — estimativa antes dos créditos do locador.</p>";
+  out.innerHTML = "<p><strong>Resultado:</strong> sobre uma base de " + fmt(base) + ", o IBS e a CBS estimados do mês somam <strong>" + fmt(soma) + "</strong>.</p><p><strong>Memória de cálculo:</strong></p>" + linhas;
+}
+</script>
+</body>
+</html>
