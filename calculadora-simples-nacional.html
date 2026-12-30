@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora do Simples Nacional: simule a alíquota efetiva e o DAS</title>
+<meta name="description" content="Informe o anexo da sua atividade, a receita dos últimos 12 meses e a receita do mês: a calculadora mostra a alíquota efetiva estimada, o valor estimado do DAS e a memória de cálculo, pelas tabelas oficiais da LC 123/2006. Simulação educativa, sem coleta de dados.">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://tributosemsegredo.com.br/calculadora-simples-nacional.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tributo Sem Segredo">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Calculadora do Simples Nacional: alíquota efetiva e DAS estimados">
+<meta property="og:description" content="Simule a alíquota efetiva e o valor do DAS da sua empresa pelas tabelas oficiais dos anexos da LC 123/2006 — com a memória de cálculo, no seu navegador, sem enviar dado nenhum.">
+<meta property="og:url" content="https://tributosemsegredo.com.br/calculadora-simples-nacional.html">
+<meta property="og:image" content="https://tributosemsegredo.com.br/img/reforma-2027.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calculadora do Simples Nacional: alíquota efetiva e DAS estimados">
+<meta name="twitter:description" content="Simule a alíquota efetiva e o DAS pelas tabelas oficiais da LC 123/2006, com a memória de cálculo.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Calculadora do Simples Nacional: simule a alíquota efetiva e o DAS","description":"Ferramenta educativa que estima a alíquota efetiva e o valor do DAS a partir das tabelas dos Anexos I a V da Lei Complementar nº 123/2006. Roda no navegador do visitante, sem coletar dados.","inLanguage":"pt-BR","author":{"@type":"Person","name":"Giordhan Nogueira Reis","jobTitle":"Advogado","description":"Advogado, OAB/BA 26.498, Porto Seguro/BA"},"publisher":{"@type":"Organization","name":"Tributo Sem Segredo","url":"https://tributosemsegredo.com.br/"}}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O valor que a calculadora mostra é o DAS que vou pagar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É uma estimativa fiel à fórmula oficial, mas o DAS real é apurado no PGDAS-D com a receita separada por atividade e por tipo de receita (revenda, indústria, serviços, receitas com substituição tributária, exportação etc.). Use a calculadora para planejar e conferir a ordem de grandeza; a apuração oficial é a do PGDAS-D."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Não sei em qual anexo a minha atividade cai. E agora?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comércio cai no Anexo I e indústria, no Anexo II. Serviços se dividem: a regra geral é o Anexo III; os serviços do § 5º-C do art. 18 da LC 123/2006 (como construção civil, vigilância, limpeza e advocacia) vão ao Anexo IV; e os serviços sujeitos ao fator R (como consultorias e tecnologia) vão ao Anexo V — ou ao Anexo III, quando a folha de salários atinge 28% ou mais da receita. Na dúvida, confirme o enquadramento com o seu contador antes de simular."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Minha empresa abriu agora e não tem 12 meses de receita. Como simulo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na regra oficial, quem está começando usa a receita acumulada proporcional: no primeiro mês, multiplica-se a receita do mês por 12. Deixe o campo dos 12 meses em branco (ou zero) e informe só a receita do mês: a calculadora aplica essa regra e avisa que fez isso."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A calculadora guarda os números que eu digito?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. A conta é feita no seu próprio navegador, sem enviar nem armazenar nenhum dado. Fechou a página, acabou: nenhum número digitado aqui chega ao site."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <a class="logo" href="index.html">Tributo <span>Sem Segredo</span></a>
+      <div class="tagline">Impostos explicados em linguagem simples</div>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="index.html#artigos">Artigos</a></li>
+      <li><a href="index.html#temas">Temas</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<article class="post">
+<h1>Calculadora do Simples Nacional: simule a alíquota efetiva e o DAS</h1>
+<p class="byline">Por <strong>Giordhan Nogueira Reis</strong>, advogado (OAB/BA 26.498) · Publicado em 30 de dezembro de 2026 · Tabelas oficiais da LC 123/2006 conferidas no Planalto em 30 de dezembro de 2026</p>
+<p class="post-meta">Tema: Simples e MEI · Ferramenta informativa — roda no seu navegador, sem coletar nenhum dado</p>
+
+<p>No Simples Nacional, quase ninguém paga a alíquota "da tabela" — paga a <strong>alíquota efetiva</strong>, que sai de uma fórmula com a receita dos últimos 12 meses. É essa conta que decide o valor do DAS. Informe abaixo o anexo da sua atividade, quanto a empresa faturou nos últimos 12 meses e quanto faturou no mês: a calculadora devolve a alíquota efetiva estimada, o DAS estimado e a conta aberta, passo a passo.</p>
+
+<div style="background:#fff8e6;border:1px solid #e6c87a;border-radius:10px;padding:14px 16px;margin:16px 0">
+<p style="margin:0"><strong>Antes de usar:</strong> isto é uma <strong>simulação educativa, sem valor fiscal</strong>. A alíquota real da sua empresa depende da receita dos últimos 12 meses separada por atividade, do <strong>fator R</strong> quando ele se aplica e de particularidades (substituição tributária, receitas de exportação, sublimite estadual). A apuração que vale é a do PGDAS-D, no Portal do Simples Nacional.</p>
+</div>
+
+<div style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:18px;margin:16px 0">
+<label for="anexo" style="display:block;font-weight:700;margin:0 0 6px">1. Anexo da atividade</label>
+<select id="anexo" style="width:100%;padding:10px;border:1px solid #b9c2d4;border-radius:8px;font-size:1rem">
+<option value="1">Anexo I — Comércio (revenda de mercadorias)</option>
+<option value="2">Anexo II — Indústria (venda de produção própria)</option>
+<option value="3" selected>Anexo III — Serviços (regra geral)</option>
+<option value="4">Anexo IV — Serviços do § 5º-C (construção, vigilância, limpeza, advocacia…)</option>
+<option value="5">Anexo V — Serviços sujeitos ao fator R (consultoria, tecnologia…)</option>
+</select>
+<label for="rbt12" style="display:block;font-weight:700;margin:16px 0 6px">2. Receita bruta dos últimos 12 meses (R$)</label>
+<input id="rbt12" type="text" inputmode="decimal" placeholder="Ex.: 600.000" style="width:100%;padding:10px;border:1px solid #b9c2d4;border-radius:8px;font-size:1rem">
+<p style="margin:6px 0 0;font-size:.92rem">É a soma do faturamento dos 12 meses anteriores ao mês da conta — não o faturamento do ano. Empresa no primeiro mês: deixe em branco que a calculadora usa a regra do início de atividade.</p>
+<label for="mes" style="display:block;font-weight:700;margin:16px 0 6px">3. Receita bruta do mês (R$)</label>
+<input id="mes" type="text" inputmode="decimal" placeholder="Ex.: 50.000" style="width:100%;padding:10px;border:1px solid #b9c2d4;border-radius:8px;font-size:1rem">
+<button type="button" onclick="simular()" style="margin-top:18px;padding:12px 20px;border-radius:8px;border:1px solid #0A2463;background:#0A2463;color:#fff;font-weight:700;font-size:1rem;cursor:pointer;width:100%">Simular o DAS</button>
+<div id="resultado" style="margin-top:18px"></div>
+</div>
+
+<h2>Como a conta é feita</h2>
+<p>A fórmula é a do art. 18 da Lei Complementar nº 123/2006, igual para todos os anexos:</p>
+<p style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:14px 16px"><strong>Alíquota efetiva = (receita de 12 meses × alíquota da faixa − parcela a deduzir) ÷ receita de 12 meses</strong><br><strong>DAS do mês = receita do mês × alíquota efetiva</strong></p>
+<p>Um exemplo com números redondos, no Anexo III (serviços): empresa com R$ 600.000 nos últimos 12 meses cai na 3ª faixa (alíquota de 13,50% e parcela a deduzir de R$ 17.640). A conta: (600.000 × 13,50% − 17.640) ÷ 600.000 = (81.000 − 17.640) ÷ 600.000 = <strong>10,56%</strong> de alíquota efetiva. Num mês de R$ 50.000 de receita, o DAS estimado é 50.000 × 10,56% = <strong>R$ 5.280,00</strong>. Repare que a alíquota efetiva (10,56%) ficou bem abaixo da alíquota da tabela (13,50%): é a parcela a deduzir fazendo o papel dela — suavizar a subida de faixa.</p>
+
+<h2>As tabelas oficiais, resumidas</h2>
+<p>Alíquota nominal e parcela a deduzir de cada faixa, por anexo (Lei Complementar nº 123/2006, redação vigente desde 2018):</p>
+<div style="overflow-x:auto">
+<table style="border-collapse:collapse;width:100%;font-size:.95rem">
+<thead>
+<tr style="background:#0A2463;color:#fff">
+<th style="padding:8px;text-align:left">Receita em 12 meses</th>
+<th style="padding:8px">Anexo I<br>Comércio</th>
+<th style="padding:8px">Anexo II<br>Indústria</th>
+<th style="padding:8px">Anexo III<br>Serviços</th>
+<th style="padding:8px">Anexo IV<br>Serviços § 5º-C</th>
+<th style="padding:8px">Anexo V<br>Fator R</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding:8px;border-bottom:1px solid #d8dee9">Até R$ 180 mil</td><td style="padding:8px;border-bottom:1px solid #d8dee9">4,00% · R$ 0</td><td style="padding:8px;border-bottom:1px solid #d8dee9">4,50% · R$ 0</td><td style="padding:8px;border-bottom:1px solid #d8dee9">6,00% · R$ 0</td><td style="padding:8px;border-bottom:1px solid #d8dee9">4,50% · R$ 0</td><td style="padding:8px;border-bottom:1px solid #d8dee9">15,50% · R$ 0</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #d8dee9">R$ 180 mil a R$ 360 mil</td><td style="padding:8px;border-bottom:1px solid #d8dee9">7,30% · R$ 5.940</td><td style="padding:8px;border-bottom:1px solid #d8dee9">7,80% · R$ 5.940</td><td style="padding:8px;border-bottom:1px solid #d8dee9">11,20% · R$ 9.360</td><td style="padding:8px;border-bottom:1px solid #d8dee9">9,00% · R$ 8.100</td><td style="padding:8px;border-bottom:1px solid #d8dee9">18,00% · R$ 4.500</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #d8dee9">R$ 360 mil a R$ 720 mil</td><td style="padding:8px;border-bottom:1px solid #d8dee9">9,50% · R$ 13.860</td><td style="padding:8px;border-bottom:1px solid #d8dee9">10,00% · R$ 13.860</td><td style="padding:8px;border-bottom:1px solid #d8dee9">13,50% · R$ 17.640</td><td style="padding:8px;border-bottom:1px solid #d8dee9">10,20% · R$ 12.420</td><td style="padding:8px;border-bottom:1px solid #d8dee9">19,50% · R$ 9.900</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #d8dee9">R$ 720 mil a R$ 1,8 milhão</td><td style="padding:8px;border-bottom:1px solid #d8dee9">10,70% · R$ 22.500</td><td style="padding:8px;border-bottom:1px solid #d8dee9">11,20% · R$ 22.500</td><td style="padding:8px;border-bottom:1px solid #d8dee9">16,00% · R$ 35.640</td><td style="padding:8px;border-bottom:1px solid #d8dee9">14,00% · R$ 39.780</td><td style="padding:8px;border-bottom:1px solid #d8dee9">20,50% · R$ 17.100</td></tr>
+<tr><td style="padding:8px;border-bottom:1px solid #d8dee9">R$ 1,8 milhão a R$ 3,6 milhões</td><td style="padding:8px;border-bottom:1px solid #d8dee9">14,30% · R$ 87.300</td><td style="padding:8px;border-bottom:1px solid #d8dee9">14,70% · R$ 85.500</td><td style="padding:8px;border-bottom:1px solid #d8dee9">21,00% · R$ 125.640</td><td style="padding:8px;border-bottom:1px solid #d8dee9">22,00% · R$ 183.780</td><td style="padding:8px;border-bottom:1px solid #d8dee9">23,00% · R$ 62.100</td></tr>
+<tr><td style="padding:8px">R$ 3,6 milhões a R$ 4,8 milhões</td><td style="padding:8px">19,00% · R$ 378.000</td><td style="padding:8px">30,00% · R$ 720.000</td><td style="padding:8px">33,00% · R$ 648.000</td><td style="padding:8px">33,00% · R$ 828.000</td><td style="padding:8px">30,50% · R$ 540.000</td></tr>
+</tbody>
+</table>
+</div>
+<p style="font-size:.92rem">Formato de cada célula: alíquota nominal · parcela a deduzir. Acima de R$ 4,8 milhões em 12 meses, a empresa passa do limite do Simples Nacional.</p>
+
+<h2>Quatro avisos antes de confiar no número</h2>
+<ul>
+<li><strong>Fator R:</strong> as atividades do Anexo V caem para o <strong>Anexo III</strong> quando a folha de salários (com encargos) dos últimos 12 meses é igual ou maior que <strong>28%</strong> da receita do mesmo período. Se é o seu caso, simule pelo Anexo III.</li>
+<li><strong>Anexo IV tem uma peça fora do DAS:</strong> nas atividades do Anexo IV, a contribuição previdenciária patronal (CPP) <strong>não</strong> está dentro da guia única — ela é recolhida à parte, pela folha. O DAS estimado aqui não a inclui.</li>
+<li><strong>Sublimite de R$ 3,6 milhões:</strong> passando desse faturamento, em vários estados o ICMS (e, nos municípios, o ISS) sai do DAS e passa a ser recolhido pela regra normal do estado. A alíquota efetiva total muda — a calculadora mostra a conta do Simples, sem essa separação.</li>
+<li><strong>Receita misturada, conta separada:</strong> quem tem mais de uma atividade (comércio e serviço, por exemplo) apura cada receita no seu anexo. Simule uma de cada vez, com a receita de 12 meses daquela atividade.</li>
+</ul>
+
+<div class="faq">
+  <h2>Perguntas frequentes</h2>
+    <div class="faq-item">
+      <h3>O valor que a calculadora mostra é o DAS que vou pagar?</h3>
+      <p>É uma estimativa fiel à fórmula oficial. O DAS real é apurado no PGDAS-D, com a receita separada por atividade e por tipo (incluindo receitas com substituição tributária e de exportação, que têm tratamento próprio). Use a calculadora para planejar e para conferir a ordem de grandeza do que o contador apurar.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Não sei em qual anexo a minha atividade cai. E agora?</h3>
+      <p>Comércio é Anexo I; indústria, Anexo II. Serviços: regra geral no Anexo III; os do § 5º-C do art. 18 da LC 123/2006 (construção civil, vigilância, limpeza, advocacia, entre outros) no Anexo IV; e os sujeitos ao fator R (consultorias, tecnologia e afins) no Anexo V — ou no III, quando a folha atinge 28% da receita. Na dúvida, confirme o enquadramento com o seu contador antes de simular: anexo errado, conta errada.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Minha empresa abriu agora e não tem 12 meses de receita. Como simulo?</h3>
+      <p>Pela regra oficial do início de atividade, a receita de 12 meses é proporcional: no primeiro mês, é a receita do mês multiplicada por 12. Deixe o campo dos 12 meses em branco e informe só a receita do mês — a calculadora aplica essa regra e avisa.</p>
+    </div>
+    <div class="faq-item">
+      <h3>A calculadora guarda os números que eu digito?</h3>
+      <p>Não. A conta roda inteira no seu navegador: nada é enviado, gravado ou compartilhado. Fechou a página, os números somem com ela.</p>
+    </div>
+</div>
+
+<div class="sources">
+<h2>Fontes oficiais</h2>
+<ul>
+<li><a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm" target="_blank" rel="noopener">Lei Complementar nº 123/2006</a> — art. 18 (fórmula da alíquota efetiva e fator R) e Anexos I a V (alíquotas e parcelas a deduzir), texto conferido no Planalto em 30 de dezembro de 2026.</li>
+<li>Portal do Simples Nacional (gov.br) — PGDAS-D, a apuração oficial do DAS.</li>
+</ul>
+</div>
+
+<div class="leia-tambem">
+  <h2>Leia também</h2>
+  <ul>
+<li><a href="como-emitir-nfse.html">Como emitir NFS-e: o passo a passo no emissor nacional e no aplicativo</a></li>
+<li><a href="como-emitir-nfe.html">Como emitir NF-e: credenciamento, certificado e a primeira nota</a></li>
+<li><a href="linha-do-tempo-reforma.html">Linha do tempo da reforma tributária (2026–2033)</a></li>
+  </ul>
+</div>
+
+<a class="back-link read-more" href="index.html#artigos">← Voltar para os artigos</a>
+<aside class="autor-box" style="background:#f4f6fb;border:1px solid #d8dee9;border-radius:10px;padding:16px;margin:22px 0">
+<p style="margin:0"><strong>Sobre o autor:</strong> Giordhan Nogueira Reis é advogado (OAB/BA 26.498), com atuação em Direito Tributário em Porto Seguro/BA e atendimento 100% virtual. É o responsável editorial deste site: pesquisa cada tema nas fontes oficiais, escreve e revisa os artigos. <a href="autor.html">Conheça o autor, o projeto e o método editorial</a>.</p>
+</aside>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>Tributo Sem Segredo</h4>
+      <p>Conteúdo informativo sobre impostos e tributos<br>em linguagem simples.</p>
+    </div>
+    <div>
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="index.html#artigos">Artigos</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+        <li><a href="termos-de-uso.html">Termos de Uso</a></li>
+        <li><a href="politica-editorial.html">Política Editorial</a></li>
+        <li><a href="contato.html">Fale conosco</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-aviso">
+    Conteúdo informativo. Não constitui aconselhamento jurídico ou contábil individual. Em caso de dúvida sobre os seus impostos, procure os canais oficiais da Receita Federal ou um profissional de sua confiança.
+  </div>
+</footer>
+<script>
+var TABELAS = {
+  "1": {nome: "Anexo I — Comércio", faixas: [[180000, 4.00, 0], [360000, 7.30, 5940], [720000, 9.50, 13860], [1800000, 10.70, 22500], [3600000, 14.30, 87300], [4800000, 19.00, 378000]]},
+  "2": {nome: "Anexo II — Indústria", faixas: [[180000, 4.50, 0], [360000, 7.80, 5940], [720000, 10.00, 13860], [1800000, 11.20, 22500], [3600000, 14.70, 85500], [4800000, 30.00, 720000]]},
+  "3": {nome: "Anexo III — Serviços", faixas: [[180000, 6.00, 0], [360000, 11.20, 9360], [720000, 13.50, 17640], [1800000, 16.00, 35640], [3600000, 21.00, 125640], [4800000, 33.00, 648000]]},
+  "4": {nome: "Anexo IV — Serviços (§ 5º-C)", faixas: [[180000, 4.50, 0], [360000, 9.00, 8100], [720000, 10.20, 12420], [1800000, 14.00, 39780], [3600000, 22.00, 183780], [4800000, 33.00, 828000]]},
+  "5": {nome: "Anexo V — Serviços (fator R)", faixas: [[180000, 15.50, 0], [360000, 18.00, 4500], [720000, 19.50, 9900], [1800000, 20.50, 17100], [3600000, 23.00, 62100], [4800000, 30.50, 540000]]}
+};
+function parseBR(v) {
+  if (!v) return 0;
+  v = String(v).replace(/[^\d.,-]/g, "");
+  if (v.indexOf(",") >= 0) {
+    v = v.replace(/\./g, "").replace(",", ".");
+  } else if (/^\d{1,3}(\.\d{3})+$/.test(v)) {
+    v = v.replace(/\./g, "");
+  }
+  var n = parseFloat(v);
+  return isNaN(n) ? 0 : n;
+}
+function fmtBRL(n) {
+  return n.toLocaleString("pt-BR", {style: "currency", currency: "BRL"});
+}
+function fmtPct(n) {
+  return n.toLocaleString("pt-BR", {minimumFractionDigits: 2, maximumFractionDigits: 4}) + "%";
+}
+function simular() {
+  var anexo = document.getElementById("anexo").value;
+  var tab = TABELAS[anexo];
+  var rbt12 = parseBR(document.getElementById("rbt12").value);
+  var mes = parseBR(document.getElementById("mes").value);
+  var out = document.getElementById("resultado");
+  var avisoInicio = "";
+  if (mes <= 0) {
+    out.innerHTML = "<p style=\"background:#fdecec;border:1px solid #e0a3a3;border-radius:8px;padding:12px 14px;margin:0\"><strong>Falta a receita do mês.</strong> Informe quanto a empresa faturou no mês para a calculadora estimar o DAS.</p>";
+    return;
+  }
+  if (rbt12 <= 0) {
+    rbt12 = mes * 12;
+    avisoInicio = "<p style=\"margin:0 0 10px\">Você não informou a receita de 12 meses, então apliquei a regra do início de atividade: receita de 12 meses = receita do mês × 12 = <strong>" + fmtBRL(rbt12) + "</strong>.</p>";
+  }
+  if (rbt12 > 4800000) {
+    out.innerHTML = "<p style=\"background:#fdecec;border:1px solid #e0a3a3;border-radius:8px;padding:12px 14px;margin:0\"><strong>Acima do limite do Simples Nacional.</strong> Com " + fmtBRL(rbt12) + " em 12 meses, a empresa passa do teto de R$ 4,8 milhões do regime — a simulação do DAS não se aplica. Procure o seu contador para tratar do desenquadramento.</p>";
+    return;
+  }
+  var faixa = null, numFaixa = 0;
+  for (var i = 0; i < tab.faixas.length; i++) {
+    if (rbt12 <= tab.faixas[i][0]) { faixa = tab.faixas[i]; numFaixa = i + 1; break; }
+  }
+  var aliq = faixa[1], ded = faixa[2];
+  var base = rbt12 * aliq / 100;
+  var efetiva = (base - ded) / rbt12 * 100;
+  var das = mes * efetiva / 100;
+  var extra = "";
+  if (anexo === "4") { extra = "<p style=\"margin:10px 0 0\">Lembrete: no Anexo IV, a contribuição previdenciária patronal (CPP) é recolhida fora do DAS, pela folha — ela não está neste valor.</p>"; }
+  if (anexo === "5") { extra = "<p style=\"margin:10px 0 0\">Lembrete: se a folha de salários dos últimos 12 meses for igual ou maior que 28% da receita (fator R), a sua atividade cai no Anexo III — simule por lá para comparar.</p>"; }
+  if (rbt12 > 3600000) { extra += "<p style=\"margin:10px 0 0\">Lembrete: acima de R$ 3,6 milhões, em vários estados o ICMS/ISS sai do DAS pelo sublimite — confira a regra do seu estado.</p>"; }
+  out.innerHTML = "<div style=\"background:#eef7ee;border:1px solid #a9cfa9;border-radius:8px;padding:14px 16px\">"
+    + avisoInicio
+    + "<p style=\"margin:0 0 6px\"><strong>" + tab.nome + "</strong> · " + numFaixa + "ª faixa (alíquota de " + fmtPct(aliq) + ", parcela a deduzir de " + fmtBRL(ded) + ")</p>"
+    + "<p style=\"margin:0 0 6px\">Memória de cálculo: (" + fmtBRL(rbt12) + " × " + fmtPct(aliq) + " − " + fmtBRL(ded) + ") ÷ " + fmtBRL(rbt12) + " = (" + fmtBRL(base) + " − " + fmtBRL(ded) + ") ÷ " + fmtBRL(rbt12) + "</p>"
+    + "<p style=\"margin:0 0 6px;font-size:1.15rem\">Alíquota efetiva estimada: <strong>" + fmtPct(efetiva) + "</strong></p>"
+    + "<p style=\"margin:0;font-size:1.15rem\">DAS estimado do mês: <strong>" + fmtBRL(das) + "</strong> <span style=\"font-size:.95rem\">(" + fmtBRL(mes) + " × " + fmtPct(efetiva) + ")</span></p>"
+    + extra
+    + "<p style=\"margin:10px 0 0;font-size:.9rem\">Simulação educativa, sem valor fiscal: a apuração oficial é a do PGDAS-D, no Portal do Simples Nacional.</p></div>";
+}
+</script>
+</body>
+</html>
