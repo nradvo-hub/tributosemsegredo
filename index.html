@@ -42,6 +42,12 @@
   "@type": "Organization",
   "name": "Tributo Sem Segredo",
   "url": "https://tributosemsegredo.com.br/",
+  "founder": {
+    "@type": "Person",
+    "name": "Giordhan Nogueira Reis",
+    "jobTitle": "Advogado",
+    "description": "Advogado, OAB/BA 26.498, Porto Seguro/BA"
+  },
   "logo": "https://tributosemsegredo.com.br/favicon.svg",
   "description": "Site brasileiro de conteúdo informativo sobre tributos — reforma tributária, Simples Nacional, MEI e Imposto de Renda — em linguagem simples, com fontes oficiais."
 }
@@ -58,8 +64,10 @@
   <nav class="main-nav">
     <ul>
       <li><a href="index.html">Início</a></li>
+      <li><a href="index.html#ferramentas">Ferramentas</a></li>
       <li><a href="index.html#artigos">Artigos</a></li>
       <li><a href="index.html#temas">Temas</a></li>
+      <li><a href="autor.html">Autor</a></li>
       <li><a href="sobre.html">Sobre</a></li>
       <li><a href="contato.html">Contato</a></li>
     </ul>
@@ -70,16 +78,37 @@
     <h1>Seus impostos, sem juridiquês</h1>
     <p>O <strong>Tributo Sem Segredo</strong> nasceu para traduzir o sistema tributário brasileiro para a linguagem do dia a dia. Aqui você encontra explicações claras sobre a reforma tributária, CBS e IBS, Simples Nacional, MEI e Imposto de Renda — sempre com indicação das fontes oficiais, para você conferir tudo na origem.</p>
     <p>Nosso conteúdo é <strong>informativo</strong>: ele ajuda você a entender o assunto e a se organizar, mas não substitui a análise do seu caso por um profissional.</p>
+    <div class="chips">
+      <a href="calculadora-nota-aluguel.html">Calculadora da nota de aluguel</a>
+      <a href="calculadora-simples-nacional.html">Calculadora do Simples Nacional</a>
+      <a href="linha-do-tempo-reforma.html">Linha do tempo da reforma</a>
+    </div>
   </section>
+
+  <h2 class="section-title" id="ferramentas">Ferramentas</h2>
+  <div class="card-grid">
+    <div class="card ferramenta">
+      <span class="tema">Ferramenta</span>
+      <h3><a href="calculadora-nota-aluguel.html">Calculadora da nota de aluguel: IBS e CBS estimados</a></h3>
+      <p>A conta da NFS-e de locação (99.03.01) com a memória aberta: base sem condomínio, redutor social de R$ 600 no residencial, redução de 70% — e a verificação de enquadramento da pessoa física. Roda no seu navegador, sem enviar dado nenhum.</p>
+      <a class="read-more" href="calculadora-nota-aluguel.html">Abrir a calculadora →</a>
+    </div>
+    <div class="card ferramenta">
+      <span class="tema">Ferramenta</span>
+      <h3><a href="calculadora-simples-nacional.html">Calculadora do Simples Nacional: alíquota efetiva e DAS</a></h3>
+      <p>Simule a alíquota efetiva e o valor do DAS da sua empresa pelas tabelas oficiais dos anexos da LC 123/2006 — com a memória de cálculo aberta, no seu navegador, sem enviar dado nenhum.</p>
+      <a class="read-more" href="calculadora-simples-nacional.html">Abrir a calculadora →</a>
+    </div>
+    <div class="card ferramenta">
+      <span class="tema">Ferramenta</span>
+      <h3><a href="linha-do-tempo-reforma.html">Linha do tempo da reforma tributária (2026–2033)</a></h3>
+      <p>A transição ano a ano: quando a CBS substitui PIS/Cofins, como o IBS sobe de 0,1% a 100% e quando ICMS e ISS acabam — toque em cada ano e veja o que muda.</p>
+      <a class="read-more" href="linha-do-tempo-reforma.html">Abrir a linha do tempo →</a>
+    </div>
+  </div>
 
   <h2 class="section-title" id="artigos">Artigos em destaque</h2>
   <div class="card-grid">
-    <div class="card">
-      <span class="tema">Ferramenta</span>
-      <h3><a href="calculadora-nota-aluguel.html">Calculadora da nota de aluguel: IBS e CBS estimados</a></h3>
-      <p>A conta da NFS-e de locação (99.03.01) com a memória aberta: base sem condomínio, redutor social de R$ 600 no residencial, redução de 70% — e a verificação de enquadramento da pessoa física.</p>
-      <a class="read-more" href="calculadora-nota-aluguel.html">Abrir a calculadora →</a>
-    </div>
     <div class="card">
       <span class="tema">Simples e MEI</span>
       <h3><a href="tabelas-de-calculo.html">Tabelas de cálculo: Simples Nacional completo e a referência da nota de aluguel</a></h3>
@@ -93,12 +122,6 @@
       <a class="read-more" href="como-calcular-das-e-aluguel.html">Ler o artigo →</a>
     </div>
     <div class="card">
-      <span class="tema">Ferramenta</span>
-      <h3><a href="calculadora-simples-nacional.html">Calculadora do Simples Nacional: alíquota efetiva e DAS</a></h3>
-      <p>Simule a alíquota efetiva e o valor do DAS da sua empresa pelas tabelas oficiais dos anexos da LC 123/2006 — com a memória de cálculo aberta, no seu navegador, sem enviar dado nenhum.</p>
-      <a class="read-more" href="calculadora-simples-nacional.html">Abrir a calculadora →</a>
-    </div>
-    <div class="card">
       <span class="tema">Simples e MEI</span>
       <h3><a href="como-emitir-nfse.html">Como emitir NFS-e: o passo a passo no emissor nacional e no aplicativo</a></h3>
       <p>Prestou um serviço e o cliente pediu a nota? O caminho completo da nota de serviço: emissor nacional, aplicativo, erros comuns, cancelamento e substituição.</p>
@@ -110,13 +133,6 @@
       <p>A nota de produto não tem emissor único: quem autoriza é a SEFAZ do seu estado. Inscrição estadual, certificado A1 ou A3, credenciamento e a primeira emissão, sem atalho falso.</p>
       <a class="read-more" href="como-emitir-nfe.html">Ler o artigo →</a>
     </div>
-    <div class="card">
-      <span class="tema">Ferramenta</span>
-      <h3><a href="linha-do-tempo-reforma.html">Linha do tempo da reforma tributária (2026–2033)</a></h3>
-      <p>A transição ano a ano: quando a CBS substitui PIS/Cofins, como o IBS sobe de 0,1% a 100% e quando ICMS e ISS acabam — toque em cada ano e veja o que muda.</p>
-      <a class="read-more" href="linha-do-tempo-reforma.html">Abrir a linha do tempo →</a>
-    </div>
-
     <div class="card">
       <span class="tema">Reforma tributária</span>
       <h3><a href="reforma-tributaria-2027.html">Reforma tributária em 2027: o que começa a valer de verdade</a></h3>
@@ -135,28 +151,35 @@
   <div class="card-grid">
     <div class="card">
       <h3>Reforma tributária</h3>
-      <p>CBS, IBS, Imposto Seletivo e o calendário da transição, ano a ano.</p>
+      <p>CBS, IBS, Imposto Seletivo e o calendário da transição, ano a ano — do mapa de 2027 à linha do tempo completa até 2033.</p>
       <a class="read-more" href="reforma-tributaria-2027.html">Ver artigos do tema →</a>
     </div>
     <div class="card">
-      <h3>Impostos no dia a dia</h3>
-      <p>O que muda na nota fiscal, no preço e no seu bolso.</p>
-      <a class="read-more" href="cbs-ibs-nota-fiscal.html">Ver artigos do tema →</a>
+      <h3>Notas fiscais</h3>
+      <p>NFS-e no emissor nacional, NF-e na SEFAZ do estado e a nova nota de aluguel: quem emite, por onde e a partir de quando.</p>
+      <a class="read-more" href="como-emitir-nfse.html">Ver artigos do tema →</a>
     </div>
     <div class="card">
-      <h3>Simples e MEI</h3>
-      <p>Regime simplificado, DAS, limites e nota fiscal.</p>
-      <a class="read-more" href="reforma-tributaria-2027.html">Ver artigos do tema →</a>
+      <h3>Simples Nacional</h3>
+      <p>Anexos, faixas, alíquota efetiva e o DAS calculado com a memória aberta — a tabela completa e a conta, número a número.</p>
+      <a class="read-more" href="tabelas-de-calculo.html">Ver artigos do tema →</a>
     </div>
     <div class="card">
-      <h3>Imposto de Renda</h3>
-      <p>Tabela, isenção, declaração e restituição sem mistério.</p>
-      <a class="read-more" href="cbs-ibs-nota-fiscal.html">Ver artigos do tema →</a>
+      <h3>Aluguel de imóveis</h3>
+      <p>A NFS-e de locação da reforma: quem emite, a base sem condomínio, o redutor social de R$ 600 e a calculadora da nota.</p>
+      <a class="read-more" href="calculadora-nota-aluguel.html">Ver artigos do tema →</a>
     </div>
   </div>
 
+  <h2 class="section-title">Quem escreve</h2>
+  <div class="autor-strip">
+    <h3>Giordhan Nogueira Reis — advogado, OAB/BA 26.498</h3>
+    <p>Advogado em Porto Seguro/BA, com atendimento virtual para todo o Brasil (Zirone Center, Av. Navegantes, 700, Sala 4, 1º andar, Centro). Escreve o Tributo Sem Segredo a partir da prática do escritório e das fontes oficiais — lei no Planalto, Receita Federal, Comitê Gestor do IBS —, sem juridiquês e sem promessa de economia de imposto.</p>
+    <a class="read-more" href="autor.html">Conhecer o autor →</a>
+  </div>
+
   <h2 class="section-title">Como usamos as fontes</h2>
-  <p>Todos os artigos deste site são escritos a partir de fontes públicas e oficiais: a legislação brasileira publicada no Planalto, os portais dos órgãos públicos competentes e os sites dos tribunais. Ao final de cada artigo, listamos as fontes consultadas para que você possa conferir a informação na origem. As regras mudam com o tempo; por isso, antes de tomar qualquer decisão, confirme a regra vigente nos canais oficiais ou com um profissional de sua confiança.</p>
+  <p>Todos os artigos deste site são escritos a partir de fontes públicas e oficiais: a legislação brasileira publicada no Planalto, os portais dos órgãos públicos competentes e os sites dos tribunais. Ao final de cada artigo, listamos as fontes consultadas para que você possa conferir a informação na origem. E o cuidado continua depois da publicação: <strong>as regras publicadas aqui são conferidas todos os dias contra os canais oficiais</strong>, e mudança de regra só entra no site depois de validada na fonte formal. O detalhamento está na nossa <a href="politica-editorial.html">Política Editorial</a>. As regras mudam com o tempo; por isso, antes de tomar qualquer decisão, confirme a regra vigente nos canais oficiais ou com um profissional de sua confiança.</p>
 </main>
 <footer class="site-footer">
   <div class="footer-inner">
@@ -170,6 +193,7 @@
         <li><a href="index.html">Início</a></li>
         <li><a href="index.html#artigos">Artigos</a></li>
         <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="autor.html">Autor</a></li>
         <li><a href="contato.html">Contato</a></li>
       </ul>
     </div>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#173F2C"/>
-  <text x="32" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#C9A227" text-anchor="middle">Tributo</text>
+  <rect width="64" height="64" rx="12" fill="#0A2463"/>
+  <text x="32" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FF6D00" text-anchor="middle">Tributo</text>
   <text x="32" y="48" font-family="Arial, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">sem segredo</text>
 </svg>

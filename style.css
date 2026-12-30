@@ -1,9 +1,9 @@
 /* Tributo Sem Segredo — folha de estilos única */
 :root {
-  --azul: #173F2C;
-  --azul-claro: #1F5C3D;
-  --dourado: #C9A227;
-  --dourado-claro: #E8CF7A;
+  --azul: #0A2463;
+  --azul-claro: #17468F;
+  --dourado: #FF6D00;
+  --dourado-claro: #FFB27A;
   --branco: #ffffff;
   --cinza-fundo: #f5f6f8;
   --cinza-texto: #333a45;
@@ -86,7 +86,7 @@ main {
   border-left: 6px solid var(--dourado);
   padding: 28px 30px;
   margin-bottom: 32px;
-  box-shadow: 0 1px 4px rgba(23,63,44,0.08);
+  box-shadow: 0 1px 4px rgba(10,36,99,0.08);
 }
 .hero h1 { color: var(--azul); font-size: 2rem; margin-bottom: 12px; line-height: 1.3; }
 .hero p { font-size: 1.05rem; }
@@ -110,7 +110,7 @@ li { margin-bottom: 7px; }
   border: 1px solid var(--cinza-borda);
   border-top: 4px solid var(--azul);
   padding: 20px 22px;
-  box-shadow: 0 1px 3px rgba(23,63,44,0.06);
+  box-shadow: 0 1px 3px rgba(10,36,99,0.06);
 }
 .card h3 { margin-top: 0; font-size: 1.12rem; }
 .card h3 a { color: var(--azul); text-decoration: none; }
@@ -134,12 +134,12 @@ article.post {
   background: var(--branco);
   padding: 34px 38px;
   border: 1px solid var(--cinza-borda);
-  box-shadow: 0 1px 4px rgba(23,63,44,0.07);
+  box-shadow: 0 1px 4px rgba(10,36,99,0.07);
 }
 article.post h1 { color: var(--azul); font-size: 1.9rem; line-height: 1.3; margin-bottom: 10px; }
 .post-meta { color: #6b7280; font-size: 0.88rem; margin-bottom: 22px; font-style: italic; }
 .callout {
-  background: #fdf6dd;
+  background: #FFF4E8;
   border-left: 5px solid var(--dourado);
   padding: 16px 20px;
   margin: 22px 0;
@@ -158,7 +158,7 @@ article.post h1 { color: var(--azul); font-size: 1.9rem; line-height: 1.3; margi
   background: var(--branco);
   padding: 30px 34px;
   border: 1px solid var(--cinza-borda);
-  box-shadow: 0 1px 4px rgba(23,63,44,0.07);
+  box-shadow: 0 1px 4px rgba(10,36,99,0.07);
 }
 
 /* ---------- Rodapé ---------- */
@@ -214,7 +214,7 @@ footer.site-footer {
   margin-top: 28px;
   background: #f2f5fa;
   border: 1px solid #dde4ee;
-  border-left: 4px solid var(--dourado, #C9A227);
+  border-left: 4px solid var(--dourado, #FF6D00);
   padding: 16px 20px;
   border-radius: 8px;
 }
@@ -228,6 +228,29 @@ footer.site-footer {
 .faq-item p { margin: 0; }
 
 a:focus-visible, button:focus-visible {
-  outline: 3px solid var(--dourado, #C9A227);
+  outline: 3px solid var(--dourado, #FF6D00);
   outline-offset: 2px;
 }
+
+/* ---------- Ferramentas, faixa do autor e atalhos (reconstrução 30/12/2026) ---------- */
+.card.ferramenta { border-top: 4px solid var(--dourado); }
+.autor-strip {
+  background: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  border-left: 6px solid var(--azul);
+  padding: 22px 26px;
+  margin: 10px 0 4px;
+  box-shadow: 0 1px 4px rgba(10,36,99,0.07);
+}
+.autor-strip h3 { margin-top: 0; font-size: 1.2rem; color: var(--azul); }
+.autor-strip p { margin-bottom: 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.chips a {
+  background: var(--azul);
+  color: var(--branco);
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.92rem;
+}
+.chips a:hover, .chips a:focus { background: var(--dourado); color: var(--azul); }
