@@ -5,8 +5,12 @@
 ## Ferramentas
 
 - [Linha do tempo da reforma tributária (2026–2033)](https://tributosemsegredo.com.br/linha-do-tempo-reforma.html): A transição da reforma do consumo ano a ano, com os percentuais oficiais da EC 132/2023 e da LC 214/2025: CBS substituindo PIS/Cofins, IBS subindo de 0,1% a 100% e a extinção de ICMS e ISS em 2033.
+- [Calculadora do Simples Nacional](https://tributosemsegredo.com.br/calculadora-simples-nacional.html): Simula a alíquota efetiva e o valor estimado do DAS a partir do anexo da atividade, da receita dos últimos 12 meses e da receita do mês, com as tabelas oficiais dos Anexos I a V da LC 123/2006 e a memória de cálculo. Simulação educativa, sem valor fiscal, que roda no navegador sem coletar dados.
 
 ## Artigos
+
+- [Como emitir NFS-e: o passo a passo no emissor nacional e no aplicativo](https://tributosemsegredo.com.br/como-emitir-nfse.html): Guia completo da nota fiscal de serviços: quem emite pelo Emissor Nacional (gov.br) e quem continua no sistema da prefeitura, o que ter em mãos, o passo a passo no computador e no aplicativo NFS-e Mobile, erros comuns, cancelamento e substituição. Com resumo rápido e áudio.
+- [Como emitir NF-e: credenciamento, certificado e a primeira nota, passo a passo](https://tributosemsegredo.com.br/como-emitir-nfe.html): Guia da nota fiscal de produto (modelo 55): inscrição estadual, certificado digital A1 ou A3, credenciamento na SEFAZ do estado, a primeira emissão, contingência, cancelamento em até 24 horas e carta de correção eletrônica. Com resumo rápido e áudio.
 
 - [Reforma tributária em 2027: o que começa a valer de verdade](https://tributosemsegredo.com.br/reforma-tributaria-2027.html): Em 2027, PIS e Cofins são substituídos pela CBS, começa o Imposto Seletivo e a transição do IBS avança. Veja o que muda em 2027, o que fica para depois e o cronograma completo da EC 132/2023.
 - [CBS e IBS na nota fiscal: por que apareceram dois impostos novos na sua nota](https://tributosemsegredo.com.br/cbs-ibs-nota-fiscal.html): Desde 2026 as notas fiscais destacam 0,9% de CBS e 0,1% de IBS, sem aumento de carga. Entenda o que é esse destaque, o que muda em 2027 e o que o consumidor e a empresa precisam saber.
